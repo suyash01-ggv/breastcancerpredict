@@ -86,13 +86,13 @@ Breast-Cancer-Prediction/
 ### 1. Clone the repository
 
 ```bash
-git clone (https://github.com/suyash01-ggv/breastcancerpredict.git)
+git clone https://github.com/suyash01-ggv/breastcancerpredict.git
 ```
 
 ### 2. Navigate to the project directory
 
 ```bash
-cd Breast-Cancer-Prediction
+cd breastcancerpredict
 ```
 
 ### 3. Install dependencies
